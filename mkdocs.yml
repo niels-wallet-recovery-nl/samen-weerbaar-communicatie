@@ -1,4 +1,6 @@
 site_name: Samen Weerbaar - Communicatie
+sit_url : niels-wallet-recovery-nl.github.io/
+repo_url:niels-wallet-recovery-nl.github.io
 theme:
   name: material
   features:

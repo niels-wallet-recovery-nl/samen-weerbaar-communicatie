@@ -1,0 +1,13 @@
+site_name: Samen Weerbaar - Communicatie
+theme:
+  name: material
+  features:
+    - toc.integrate          # headings of the current page in the LEFT sidebar
+    - navigation.sections    # group sections visually
+    - navigation.top         # "back to top" button
+    - search.suggest
+markdown_extensions:
+  - toc:
+      permalink: true
+      toc_depth: 1-6        # include every heading level
+      

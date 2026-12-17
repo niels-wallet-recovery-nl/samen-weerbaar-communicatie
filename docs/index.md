@@ -125,6 +125,7 @@ direct als companion via Bluetooth met de MeshCore-app.
 Twijfel je? Begin met de Wio Tracker L1 Pro: beste balans tussen prijs,
 accucapaciteit en gebruiksgemak. Voor kinderen of niet-technische buren is de
 T1000-E de laagste drempel.
+![Hardware advies beste mesh core companion nodes](img/mesh-core-hardware-advies.png)
 
 #### 1. Hoe verbind je met je Mesh Core companion?
 

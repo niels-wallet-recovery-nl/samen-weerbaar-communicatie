@@ -1,6 +1,6 @@
 site_name: Samen Weerbaar - Communicatie
-sit_url : niels-wallet-recovery-nl.github.io/
-repo_url: niels-wallet-recovery-nl.github.io
+site_url: https://niels-wallet-recovery-nl.github.io/
+repo_url: https://github.com/niels-wallet-recovery-nl/<repository-name>
 theme:
   name: material
   features:
@@ -12,4 +12,3 @@ markdown_extensions:
   - toc:
       permalink: true
       toc_depth: 1-6        # include every heading level
-      

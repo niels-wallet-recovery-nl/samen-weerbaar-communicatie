@@ -103,7 +103,7 @@ luisteren een fractie van de stroom van een ESP32 (bv. Heltec V4): verwacht
 dagen tot weken batterijduur tegenover ongeveer één dag. Alle drie werken ze
 direct als companion via Bluetooth met de MeshCore-app.
 
-**Koop altijd de 868 MHz-versie** — de 915 MHz-variant (VS) mag in Europa niet gebruikt worden.  
+⚠️**Koop altijd de 868 MHz-versie** — de 915 MHz-variant (VS) mag in Europa niet gebruikt worden.  
 
 1. **Seeed Wio Tracker L1 Pro** — de alleskunner.
    nRF52840, ingebouwde accu van 2000 mAh, GPS, OLED-scherm en joystick.
@@ -135,7 +135,7 @@ T1000-E de laagste drempel.
 - De officiële app is closed source; de community-app **MeshCore Open** is het open-source alternatief. Moet je nog firmware op je companion node zetten, dan kan dat via de [MeshCore flasher](https://meshcore.io/flasher).
 
 
-1. Apparaat volledig opladen (LED geeft laadstatus), inschakelen; welkomstscherm/basismenu verschijnt.
+1. Apparaat volledig opladen (LED geeft laadstatus), inschakelen; welkomsscherm/basismenu verschijnt.
 2. App openen — zoekt automatisch naar apparaten in de buurt.
 3. BLE-tab: kies je node in de lijst.
 4. PIN invoeren als je telefoon erom vraagt.
@@ -144,7 +144,7 @@ T1000-E de laagste drempel.
 #### 2. Configuratie
 
 1. Welkomstscherm → volgende.
-2. **Naam invoeren** — dit is publiek op de mesh: gebruik nooit je echte naam of adres.
+2. **Naam invoeren** — dit is publiek op de mesh: gebruik nooit je echte naam of adres. Een goed voorbeeld van een naam om je locatie ongeveer herkenbaar te maken LAND-STAd-WIJK-Naam, e.g. `NL-WAG-KO-Alice`
 3. **Radio-preset kiezen.** Nodes horen elkaar alleen op dezelfde combinatie van frequentie/bandwidth/spreading factor:
 
 | Regio                                            | Preset                               | Instellingen                                        |
@@ -249,3 +249,13 @@ Repeater-doorsturen regelt MeshCore automatisch; er is op de repeaterpagina geen
 | Nieuwe mensen kunnen mij niet bereiken                                                                                                                          | Contactenlijst zit vol: oude contacten verwijderen of auto-add beperken                                                           |
 | Berichten naar één persoon falen steeds                                                                                                                         | Pad van dat contact resetten en opnieuw sturen                                                                                    |
 | Geen andere gebruikers gezien (NL)                                                                                                                              | Check de LocalMesh-kaart, ga naar buiten (hoog), of plaats een repeater voor meer bereik                                          |
+
+## Wanneer gebruik je Signal en wanneer MeshCore?
+
+Voor de dagelijkse gang van zaken kan je gewoon de chatgroep gebruiken:
+leren van elkaar, workshops delen, mededelingen doen. Ook voor een "droge oefening" volstaan de chatgroep en gewone telefoons.
+
+Wil je een "natte oefening" doen, dus een noodsituatie echt simuleren zonder stroom en zonder mobiel netwerk, dan oefen je met de MeshCore
+companion nodes. Zo ervaren deelnemers hoe het is om berichten te sturen zonder internet of bereik. Dit kan je oefenen door de mobiele telefoons op "vliegtuig mode" te zetten, dan handmatig bluetooth aan te zetten. Dan heb je goede simulatie.
+
+Vergeet niet om vooraf een room server op te zetten, of om elkaars contactgegevens te delen!

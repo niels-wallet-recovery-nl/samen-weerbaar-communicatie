@@ -1,0 +1,33 @@
+# zensical.toml
+
+[project]
+site_name = "Samen Weerbaar - Communicatie"
+
+[project.theme]
+variant = "modern"
+features = [
+  "toc.integrate",       # headings of the current page in the LEFT sidebar
+  "navigation.sections", # group sections visually
+  "navigation.top",      # "back to top" button
+  "search.suggest",
+]
+
+# Palette toggle for light mode
+[[project.theme.palette]]
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Verander naar donkere modus"
+
+# Palette toggle for dark mode
+[[project.theme.palette]]
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Verander naar lichte modus"
+
+[project.markdown_extensions]
+attr_list = {}
+md_in_html = {}
+
+[project.markdown_extensions.toc]
+permalink = true
+toc_depth = "1-6"        # include every heading level
